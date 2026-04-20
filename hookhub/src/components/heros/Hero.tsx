@@ -51,6 +51,8 @@ export default function Hero() {
             <span className="text-sm font-medium text-[#d97757]">Community-Powered Automation</span>
           </div>
 
+          {/* TODO: remove temp */}
+          <div>temp</div>
           {/* Headline */}
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-[var(--foreground)] mb-6 leading-[1.05] tracking-tight animate-slide-up">
             <span className="block">Supercharge</span>
